@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Video Edge Zoom",
+  "version": "1.0",
+  "description": "Zoom and crop videos to fit edge-to-edge on your screen.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Toggle Video Zoom (Alt+Z)"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "toggle-zoom": {
+      "suggested_key": {
+        "default": "Alt+Z"
+      },
+      "description": "Toggle video edge-to-edge zoom"
+    }
+  }
+}
